@@ -4,6 +4,8 @@ A collection of responsive, mobile-first page layouts built with CSS Grid and Fl
 
 I built these because I was tired of starting every project from a blank HTML file. These are the layouts I reach for most often — a dashboard, a blog, a portfolio, documentation, and a landing page. Each one is semantic, accessible, and works on a phone without any media query hacks.
 
+chrckouts here: https://lexxakaatune.github.io/PageLayouts/
+
 ---
 
 ## What's inside
