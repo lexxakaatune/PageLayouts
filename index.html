@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Layouts</title>
+  <style>
+    :root {
+      --font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .layout-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    .layout-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .layout-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+
+    .layout-card h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .layout-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .layout-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .layout-card a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (min-width: 640px) {
+      .layout-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Page Layouts</h1>
+      <p>Responsive, mobile-first page skeletons built with CSS Grid and Flexbox.</p>
+    </header>
+
+    <ul class="layout-list">
+      <li class="layout-card">
+        <h2>Dashboard</h2>
+        <p>Sidebar navigation, stat cards, and activity feed. Collapses to off-canvas on mobile.</p>
+        <a href="dashboard/index.html">View layout &rarr;</a>
+      </li>
+      <li class="layout-card">
+        <h2>Blog</h2>
+        <p>Featured post, article grid, and sidebar widgets. Stacks to single column on mobile.</p>
+        <a href="blog/index.html">View layout &rarr;</a>
+      </li>
+      <li class="layout-card">
+        <h2>Portfolio</h2>
+        <p>Hero section, project grid, about, and contact. Clean and minimal.</p>
+        <a href="portfolio/index.html">View layout &rarr;</a>
+      </li>
+      <li class="layout-card">
+        <h2>Documentation</h2>
+        <p>Sidebar nav with collapsible menu, content area, and code blocks. Perfect for docs sites.</p>
+        <a href="documentation/index.html">View layout &rarr;</a>
+      </li>
+      <li class="layout-card">
+        <h2>Landing Page</h2>
+        <p>Hero, features, pricing tiers, and CTA. Everything you need for a product launch.</p>
+        <a href="landing-page/index.html">View layout &rarr;</a>
+      </li>
+    </ul>
+
+    <footer>
+      <p>This preview will increase over time. feel free to add more from the repo <a href="https://github.com/lexxakaatune/PageLayouts">https://github.com/lexxakaatune/PageLayouts</a></p>
+      <p>MIT License. Copy, paste, customize.</p>
+    </footer>
+  </div>
+</body>
+</html>

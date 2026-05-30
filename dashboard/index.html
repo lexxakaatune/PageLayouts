@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <strong class="logo">Dash</strong>
+      </header>
+      <nav class="sidebar-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#" class="active" aria-current="page">Overview</a></li>
+          <li><a href="#">Analytics</a></li>
+          <li><a href="#">Customers</a></li>
+          <li><a href="#">Orders</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <h1>Dashboard</h1>
+        <div class="user">JD</div>
+      </header>
+
+      <main class="content">
+        <section class="stats" aria-label="Statistics">
+          <article class="stat-card">
+            <h2>Revenue</h2>
+            <p class="stat-value">$24,500</p>
+          </article>
+          <article class="stat-card">
+            <h2>Users</h2>
+            <p class="stat-value">1,204</p>
+          </article>
+          <article class="stat-card">
+            <h2>Orders</h2>
+            <p class="stat-value">856</p>
+          </article>
+          <article class="stat-card">
+            <h2>Growth</h2>
+            <p class="stat-value">+12%</p>
+          </article>
+        </section>
+
+        <section class="data-section" aria-label="Recent activity">
+          <h2>Recent Activity</h2>
+          <ul class="activity-list">
+            <li><strong>New order</strong> <time datetime="2026-05-29">Today</time></li>
+            <li><strong>User signup</strong> <time datetime="2026-05-28">Yesterday</time></li>
+            <li><strong>Payment received</strong> <time datetime="2026-05-28">Yesterday</time></li>
+            <li><strong>Refund processed</strong> <time datetime="2026-05-27">2 days ago</time></li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const sidebar = document.querySelector('.sidebar');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      sidebar.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

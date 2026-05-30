@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="site-header">
+      <a href="#" class="logo">The Blog</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#">Tech</a></li>
+          <li><a href="#">Design</a></li>
+          <li><a href="#">Life</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content">
+      <article class="featured-post">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Code on laptop" />
+        </figure>
+        <div class="featured-content">
+          <span class="tag">Featured</span>
+          <h1><a href="#">Building Accessible Web Components from Scratch</a></h1>
+          <p>Learn how semantic HTML and ARIA attributes make your components work for everyone, including screen readers and keyboard users.</p>
+          <footer>
+            <time datetime="2026-05-29">May 29, 2026</time>
+          </footer>
+        </div>
+      </article>
+
+      <div class="post-grid">
+        <article class="post-card">
+          <figure><img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?auto=format&fit=crop&w=400&q=80" alt="Code editor" /></figure>
+          <div class="post-body">
+            <span class="tag">CSS</span>
+            <h2><a href="#">Modern Layout Techniques</a></h2>
+            <time datetime="2026-05-28">May 28, 2026</time>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80" alt="Phone screen" /></figure>
+          <div class="post-body">
+            <span class="tag">Mobile</span>
+            <h2><a href="#">Mobile-First Design Patterns</a></h2>
+            <time datetime="2026-05-27">May 27, 2026</time>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <figure><img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=400&q=80" alt="Coffee and notebook" /></figure>
+          <div class="post-body">
+            <span class="tag">Life</span>
+            <h2><a href="#">Why I Write Code Every Day</a></h2>
+            <time datetime="2026-05-26">May 26, 2026</time>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <aside class="sidebar" aria-label="Sidebar">
+      <section class="widget">
+        <h2>About</h2>
+        <p>A blog about building things for the web. No frameworks, no fluff.</p>
+      </section>
+      <section class="widget">
+        <h2>Categories</h2>
+        <ul>
+          <li><a href="#">CSS (12)</a></li>
+          <li><a href="#">JavaScript (8)</a></li>
+          <li><a href="#">Accessibility (5)</a></li>
+          <li><a href="#">Design (7)</a></li>
+        </ul>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <p>This preview will increase over time. feel free to add more from the repo <a href="https://github.com/lexxakaatune/PageLayouts">https://github.com/lexxakaatune/PageLayouts</a></p>
+      <p>&copy; 2026 The Blog. Built with plain HTML and CSS.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm Alex</h1>
+      <p>I build accessible, responsive web interfaces with plain HTML and CSS.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View Work</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected Work</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Dashboard project" /></figure>
+          <div class="project-body">
+            <h3><a href="#">Analytics Dashboard</a></h3>
+            <p>A responsive dashboard built with CSS Grid and custom properties.</p>
+            <span class="tag">CSS</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <figure><img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?auto=format&fit=crop&w=600&q=80" alt="E-commerce project" /></figure>
+          <div class="project-body">
+            <h3><a href="#">E-commerce Store</a></h3>
+            <p>Product cards, cart, and checkout flow with semantic HTML.</p>
+            <span class="tag">HTML</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <figure><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Blog project" /></figure>
+          <div class="project-body">
+            <h3><a href="#">Tech Blog</a></h3>
+            <p>A content-focused blog with accessible navigation and typography.</p>
+            <span class="tag">Accessibility</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>I've been building for the web for 5 years. I believe in semantic HTML, progressive enhancement, and writing CSS that lasts. No frameworks required.</p>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Have a project in mind? Let's talk.</p>
+      <a href="https://codebylex.netlify.app/#contact" class="btn btn-primary">codebylex</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>This preview will increase over time. feel free to add more from the repo <a href="https://github.com/lexxakaatune/PageLayouts">https://github.com/lexxakaatune/PageLayouts</a></p>
+    <p>&copy; 2026 Alex. Built with plain HTML and CSS.</p>
+  </footer>
+</body>
+</html>

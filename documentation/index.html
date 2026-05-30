@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <a href="#" class="logo">Docs</a>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+      <nav class="sidebar-nav" aria-label="Documentation navigation">
+        <ul>
+          <li><a href="#" class="active" aria-current="page">Getting Started</a></li>
+          <li><a href="#">Installation</a></li>
+          <li><a href="#">Configuration</a></li>
+          <li><a href="#">Components</a></li>
+          <li><a href="#">API Reference</a></li>
+          <li><a href="#">Theming</a></li>
+          <li><a href="#">Deployment</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <article>
+        <header>
+          <h1>Getting Started</h1>
+          <p class="lead">Learn how to install and configure the project in under 5 minutes.</p>
+        </header>
+
+        <section aria-labelledby="install-heading">
+          <h2 id="install-heading">Installation</h2>
+          <p>Clone the repository and install dependencies with your package manager of choice.</p>
+          <pre><code>git clone https://github.com/example/project.git
+cd project
+npm install</code></pre>
+        </section>
+
+        <section aria-labelledby="config-heading">
+          <h2 id="config-heading">Configuration</h2>
+          <p>Create a <code>config.json</code> file in the root of your project. The minimal configuration looks like this:</p>
+          <pre><code>{
+  "name": "my-project",
+  "version": "1.0.0",
+  "port": 3000
+}</code></pre>
+        </section>
+
+        <section aria-labelledby="next-heading">
+          <h2 id="next-heading">Next Steps</h2>
+          <p>Now that you have the project running, check out the <a href="#">Components</a> section to learn about the available UI elements.</p>
+        </section>
+      </article>
+
+      <footer class="page-footer">
+        <a href="#" class="prev">&larr; Previous</a>
+        <a href="#" class="next">Next &rarr;</a>
+        <p>This preview will increase over time. feel free to add more from the repo <a href="https://github.com/lexxakaatune/PageLayouts">https://github.com/lexxakaatune/PageLayouts</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const sidebar = document.querySelector('.sidebar');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      sidebar.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
